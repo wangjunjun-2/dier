@@ -1,4 +1,5 @@
-name = "sim-card-system"
+[assets]
+directory = "./dist"   # 换成你的实际输出目录
 compatibility_date = "2026-05-22"
 pages_build_output_dir = "."
 
